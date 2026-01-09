@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently working on AI, ML, GenAI, Cloud, DevOps & MLOps based Project.<br>I'm Looking to collaborate on AI, ML, GenAI, Cloud, DevOps & MLOps.<br>I'm looking for help with AI, ML, GenAI, Cloud, DevOps & MLOps experts.<br>I'm currently leaning AI, ML, GenAI, Cloud, DevOps & MLOps.<br>Ask me about Mobility, Native and Hybrid Mobile apps development, GenAI backed and React.js web development with python backend.<br>I'm love coding and tech solution architectures an wanna become a engineering manager.
+I'm currently working on AI, ML, GenAI, Cloud, DevOps & MLOps based Project.<br>I'm Looking to collaborate on AI, ML, GenAI, Cloud, DevOps & MLOps.<br>I'm looking for help with AI, ML, GenAI, Cloud, DevOps & MLOps experts.<br>I'm currently leaning AI, ML, GenAI, Cloud, DevOps & MLOps.<br>Ask me about Mobility, Native and Hybrid Mobile apps development, GenAI backed and React.js web development with python backend.<br>I love coding and tech solution architectures an wanna become a engineering manager.
 
 
 # 💻 Tech Stack:
